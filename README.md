@@ -83,22 +83,22 @@ Material keys: softwood_plywood, hardwood_plywood, osb, mdf, particleboard, mari
 
 Primary sources:
 
-- APA Y510 Plywood Design Specification (1997), Table 1: https://law.resource.org/pub/us/cfr/ibr/inc/ansi/apa.y510.1997.pdf
-- NIST PS 2 revision, 2018 ballot changes (document titled PS 2-xx): https://www.nist.gov/document/ps2revisionsfinalaug2018pdf
-- USDA FPL Wood Handbook (FPL-GTR-282) Ch. 5: https://research.fs.usda.gov/download/treesearch/62244.pdf
-- USDA FPL Wood Handbook Ch. 4, Table 4-6a: https://research.fs.usda.gov/download/treesearch/62243.pdf
-- LP sub-flooring guide, weight table: https://pdf.lowes.com/productdocuments/1ff03d4b-57c7-4b4b-981c-39aa9bd11f06/12069001.pdf
-- Canadian Wood Council, North American particleboard EPD: https://cwc.ca/wp-content/uploads/2019/03/Particle-Board.pdf
-- Roseburg Medite MDF: https://www.buildsite.com/pdf/roseburg/Medite-MDF-Product-Data-2253208.pdf
-- Roseburg Medite II: https://www.buildsite.com/pdf/roseburg/Medite-II-Product-Data-2253169.pdf (moisture-resistant MR50 grade, for reference)
-- Roseburg SkyBlend particleboard: https://www.buildsite.com/pdf/roseburg/SkyBlend-Particleboard-Product-Data-2253543.pdf
-- Roseburg UltraBlend particleboard: https://www.buildsite.com/pdf/roseburg/UltraBlend-Particleboard-Product-Data-1867601.pdf
-- Chesapeake Light Craft, Okoume marine plywood (BS1088): https://clcboats.com/products/okoume-marine-plywood
+- APA Y510 Plywood Design Specification (1997), Table 1: <https://law.resource.org/pub/us/cfr/ibr/inc/ansi/apa.y510.1997.pdf>
+- NIST PS 2 revision, 2018 ballot changes (document titled PS 2-xx): <https://www.nist.gov/document/ps2revisionsfinalaug2018pdf>
+- USDA FPL Wood Handbook (FPL-GTR-282) Ch. 5: <https://research.fs.usda.gov/download/treesearch/62244.pdf>
+- USDA FPL Wood Handbook Ch. 4, Table 4-6a: <https://research.fs.usda.gov/download/treesearch/62243.pdf>
+- LP sub-flooring guide, weight table: <https://pdf.lowes.com/productdocuments/1ff03d4b-57c7-4b4b-981c-39aa9bd11f06/12069001.pdf>
+- Canadian Wood Council, North American particleboard EPD: <https://cwc.ca/wp-content/uploads/2019/03/Particle-Board.pdf>
+- Roseburg Medite MDF: <https://www.buildsite.com/pdf/roseburg/Medite-MDF-Product-Data-2253208.pdf>
+- Roseburg Medite II: <https://www.buildsite.com/pdf/roseburg/Medite-II-Product-Data-2253169.pdf> (moisture-resistant MR50 grade, for reference)
+- Roseburg SkyBlend particleboard: <https://www.buildsite.com/pdf/roseburg/SkyBlend-Particleboard-Product-Data-2253543.pdf>
+- Roseburg UltraBlend particleboard: <https://www.buildsite.com/pdf/roseburg/UltraBlend-Particleboard-Product-Data-1867601.pdf>
+- Chesapeake Light Craft, Okoume marine plywood (BS1088): <https://clcboats.com/products/okoume-marine-plywood>
 
-The values were calculated with the live calculator at https://twocutweb.com/tools/plywood/ on 2026-12-07. The same values appear in the weight chart at https://twocutweb.com/tools/plywood/weight-chart/.
+The values were calculated with the live calculator at <https://twocutweb.com/tools/plywood/> on 2026-12-07. The same values appear in the weight chart at <https://twocutweb.com/tools/plywood/weight-chart/>.
 
 This repository was created by the operator of the TwoCut website, twocutweb.com.
 
 ## License
 
-Creative Commons Attribution 4.0 International (CC BY 4.0). https://creativecommons.org/licenses/by/4.0/
+Creative Commons Attribution 4.0 International (CC BY 4.0). <https://creativecommons.org/licenses/by/4.0/>
