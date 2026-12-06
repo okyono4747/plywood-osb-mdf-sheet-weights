@@ -12,6 +12,7 @@ Weight per sheet, lb (kg).
 |---|---|---|---|---|---|---|
 | 1/4 in | 23.5 (10.6) | 28.3 (12.8) | 26.6 (12.1) | 31.2 (14.2) | 29.5 (13.4) | 20.8 (9.4) |
 | 3/8 in | 35.2 (16.0) | 42.5 (19.3) | 40.0 (18.1) | 46.8 (21.2) | 44.3 (20.1) | 31.2 (14.2) |
+| 7/16 in | — | — | 46.6 (21.1) | — | — | — |
 | 1/2 in | 46.9 (21.3) | 56.6 (25.7) | 53.3 (24.2) | 62.4 (28.3) | 59.1 (26.8) | 41.6 (18.9) |
 | 5/8 in | 58.7 (26.6) | 70.8 (32.1) | 66.6 (30.2) | 78.0 (35.4) | 73.9 (33.5) | 52.0 (23.6) |
 | 3/4 in | 70.4 (31.9) | 84.9 (38.5) | 79.9 (36.2) | 93.6 (42.5) | 88.6 (40.2) | 62.4 (28.3) |
@@ -26,6 +27,7 @@ Weight per sheet, kg.
 | 3 mm | 5.0 | 6.1 | 5.7 | 6.7 | 6.3 | 4.5 |
 | 6 mm | 10.1 | 12.1 | 11.4 | 13.4 | 12.7 | 8.9 |
 | 9 mm | 15.1 | 18.2 | 17.1 | 20.1 | 19.0 | 13.4 |
+| 11.1125 mm (7/16 in) | — | — | 21.2 | — | — | — |
 | 12 mm | 20.1 | 24.3 | 22.9 | 26.8 | 25.4 | 17.9 |
 | 15 mm | 25.2 | 30.4 | 28.6 | 33.5 | 31.7 | 22.3 |
 | 18 mm | 30.2 | 36.4 | 34.3 | 40.2 | 38.0 | 26.8 |
@@ -72,8 +74,8 @@ Basis for each density:
 
 ## Files
 
-- sheet_weights_4x8_inch.csv: 36 rows (6 materials x 6 thicknesses). Columns: material, nominal_thickness_in, thickness_mm, sheet, weight_lb, weight_kg, weight_lb_per_ft2, assumed_density_kg_m3, density_range_kg_m3, source.
-- sheet_weights_1220x2440_metric.csv: 42 rows (6 materials x 7 thicknesses). Columns: material, thickness_mm, sheet, weight_kg, weight_kg_per_m2, assumed_density_kg_m3, density_range_kg_m3, source.
+- sheet_weights_4x8_inch.csv: 37 rows (6 materials x 6 thicknesses, plus one row for 7/16 in OSB). Columns: material, nominal_thickness_in, thickness_mm, sheet, weight_lb, weight_kg, weight_lb_per_ft2, assumed_density_kg_m3, density_range_kg_m3, source.
+- sheet_weights_1220x2440_metric.csv: 43 rows (6 materials x 7 thicknesses, plus one row for 7/16 in OSB at 11.1125 mm). Columns: material, thickness_mm, sheet, weight_kg, weight_kg_per_m2, assumed_density_kg_m3, density_range_kg_m3, source.
 
 In sheet_weights_4x8_inch.csv the sheet column reads 4 x 8 ft (1219.2 x 2438.4 mm). In sheet_weights_1220x2440_metric.csv it reads 1220 x 2440 mm.
 
@@ -95,7 +97,7 @@ Primary sources:
 - Roseburg UltraBlend particleboard: <https://www.buildsite.com/pdf/roseburg/UltraBlend-Particleboard-Product-Data-1867601.pdf>
 - Chesapeake Light Craft, Okoume marine plywood (BS1088): <https://clcboats.com/products/okoume-marine-plywood>
 
-The values were calculated with the live calculator at <https://twocutweb.com/tools/plywood/> on 2026-12-07. The same values appear in the weight chart at <https://twocutweb.com/tools/plywood/weight-chart/>.
+The values were calculated with the live calculator at <https://twocutweb.com/tools/plywood/> on 2026-12-07. The weight chart at <https://twocutweb.com/tools/plywood/weight-chart/> shows the same weight values (lb and kg) as the CSV rows, except 7/16 in OSB, which is not in its weight tables. The 7/16 in OSB values (4 x 8 ft and 1220 x 2440 mm) are on the 7/16 in OSB weight page at <https://twocutweb.com/tools/plywood/7-16-inch-osb-weight/>. The particleboard values for 1/2, 5/8 and 3/4 in and for 12, 18 and 25 mm are on the particleboard weight page at <https://twocutweb.com/tools/plywood/particleboard-weight/>.
 
 This repository was created by the operator of the TwoCut website, twocutweb.com.
 
