@@ -83,19 +83,32 @@ Material keys: softwood_plywood, hardwood_plywood, osb, mdf, particleboard, mari
 
 ## Sources
 
-Primary sources:
+Sources, by type:
 
-- APA Y510 Plywood Design Specification (1997), Table 1: <https://law.resource.org/pub/us/cfr/ibr/inc/ansi/apa.y510.1997.pdf>
+Standards and reference books:
+
+- APA Y510 Plywood Design Specification (1997), Table 1: <https://law.resource.org/pub/us/cfr/ibr/inc/ansi/apa.y510.1997.pdf> (trade association design specification)
 - NIST PS 2 revision, 2018 ballot changes (document titled PS 2-xx): <https://www.nist.gov/document/ps2revisionsfinalaug2018pdf>
 - USDA FPL Wood Handbook (FPL-GTR-282) Ch. 5: <https://research.fs.usda.gov/download/treesearch/62244.pdf>
 - USDA FPL Wood Handbook Ch. 4, Table 4-6a: <https://research.fs.usda.gov/download/treesearch/62243.pdf>
-- LP sub-flooring guide, weight table: <https://pdf.lowes.com/productdocuments/1ff03d4b-57c7-4b4b-981c-39aa9bd11f06/12069001.pdf>
-- Canadian Wood Council, North American particleboard EPD: <https://cwc.ca/wp-content/uploads/2019/03/Particle-Board.pdf>
+
+Manufacturer data:
+
+- LP sub-flooring guide, weight table: <https://pdf.lowes.com/productdocuments/1ff03d4b-57c7-4b4b-981c-39aa9bd11f06/12069001.pdf> (LP manufacturer document, hosted on a retailer site)
 - Roseburg Medite MDF: <https://www.buildsite.com/pdf/roseburg/Medite-MDF-Product-Data-2253208.pdf>
 - Roseburg Medite II: <https://www.buildsite.com/pdf/roseburg/Medite-II-Product-Data-2253169.pdf> (moisture-resistant MR50 grade, for reference)
 - Roseburg SkyBlend particleboard: <https://www.buildsite.com/pdf/roseburg/SkyBlend-Particleboard-Product-Data-2253543.pdf>
 - Roseburg UltraBlend particleboard: <https://www.buildsite.com/pdf/roseburg/UltraBlend-Particleboard-Product-Data-1867601.pdf>
-- Chesapeake Light Craft, Okoume marine plywood (BS1088): <https://clcboats.com/products/okoume-marine-plywood>
+
+Industry environmental product declaration:
+
+- Canadian Wood Council, North American particleboard EPD: <https://cwc.ca/wp-content/uploads/2019/03/Particle-Board.pdf>
+
+Retailer weight list:
+
+- Chesapeake Light Craft, Okoume marine plywood (BS1088): <https://clcboats.com/products/okoume-marine-plywood> (a boat-kit retailer's product page; no manufacturer data sheet was used for okoume)
+
+The same data, with weight per area, the low-high range and CSV downloads, is on <https://twocutweb.com/tools/plywood/sheet-weight-data/>.
 
 The values were calculated with the live calculator at <https://twocutweb.com/tools/plywood/> on 2026-12-07. The weight chart at <https://twocutweb.com/tools/plywood/weight-chart/> shows the same weight values (lb and kg) as the CSV rows, except 7/16 in OSB, which is not in its weight tables. The 7/16 in OSB values (4 x 8 ft and 1220 x 2440 mm) are on the 7/16 in OSB weight page at <https://twocutweb.com/tools/plywood/7-16-inch-osb-weight/>. The particleboard values for 1/2, 5/8 and 3/4 in and for 12, 18 and 25 mm are on the particleboard weight page at <https://twocutweb.com/tools/plywood/particleboard-weight/>.
 
